@@ -1,0 +1,8 @@
+{
+  "name": "MeshPulse",
+  "description": "Test Wi-Fi speeds, signal strength, latency, and node roaming across mesh network points in your home.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

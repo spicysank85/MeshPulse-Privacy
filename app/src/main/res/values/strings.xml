@@ -1,0 +1,183 @@
+<resources>
+    <string name="app_name">MeshPulse</string>
+
+    <!-- Navigation -->
+    <string name="nav_test">Test</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_compare">Compare</string>
+    <string name="nav_history">History</string>
+
+    <!-- Test Screen -->
+    <string name="test_screen_title">Speed Test</string>
+    <string name="test_start">Start Test</string>
+    <string name="test_stop">Stop</string>
+    <string name="test_retest">Run Again</string>
+    <string name="test_select_point">Mesh Point</string>
+    <string name="test_add_point">Add Point</string>
+    <string name="test_no_point_selected">Quick Test (No Point)</string>
+    <string name="test_phase_idle">Ready to measure</string>
+    <string name="test_phase_ping">Measuring latency…</string>
+    <string name="test_phase_download">Testing download…</string>
+    <string name="test_phase_upload">Testing upload…</string>
+    <string name="test_phase_complete">Test complete</string>
+    <string name="test_phase_error">Test failed</string>
+    <string name="test_phase_cancelled">Test cancelled</string>
+    <string name="label_download">Download</string>
+    <string name="label_upload">Upload</string>
+    <string name="label_ping">Ping</string>
+    <string name="label_jitter">Jitter</string>
+    <string name="label_loss">Loss</string>
+    <string name="unit_mbps">Mbps</string>
+    <string name="unit_ms">ms</string>
+    <string name="unit_dbm">dBm</string>
+    <string name="unit_percent">%</string>
+    <string name="mode_quick">Quick</string>
+    <string name="mode_standard">Standard</string>
+    <string name="mode_thorough">Thorough</string>
+
+    <!-- Telemetry & Permission -->
+    <string name="wifi_permission_title">Unlock Mesh Node Detection</string>
+    <string name="wifi_permission_body">Android requires foreground location access to read your Wi-Fi network name and mesh node BSSID (MAC address).</string>
+    <string name="wifi_permission_grant">Enable</string>
+    <string name="wifi_offline">Offline — no internet connection</string>
+    <string name="wifi_cellular">Cellular network active</string>
+    <string name="wifi_unknown_ssid">Protected Wi-Fi</string>
+    <string name="wifi_roamed_notice">Node switched</string>
+    <string name="wifi_link_speed">Link</string>
+    <string name="wifi_gateway">Gateway</string>
+    <string name="wifi_band">Band</string>
+    <string name="wifi_bssid">BSSID</string>
+    <string name="wifi_channel">Ch %1$d</string>
+
+    <!-- Map Screen -->
+    <string name="map_screen_title">Mesh Map</string>
+    <string name="map_hint_drag">Drag points to match your home layout. Tap a node to inspect or test.</string>
+    <string name="map_empty_title">Map Your Mesh Points</string>
+    <string name="map_empty_body">Add rooms or satellite router spots to visualize coverage, spot dead zones, and track roaming across nodes.</string>
+    <string name="map_add_first">Add First Point</string>
+    <string name="map_fastest">Fastest</string>
+    <string name="map_weakest">Weakest</string>
+    <string name="map_spread">Drop-off</string>
+
+    <!-- Compare Screen -->
+    <string name="compare_screen_title">Compare</string>
+    <string name="compare_empty_title">No Node Data Yet</string>
+    <string name="compare_empty_body">Run speed tests at two or more mesh points to rank performance and spot signal drop-offs.</string>
+    <string name="compare_share_report">Share Report</string>
+    <string name="compare_all_bands">All</string>
+    <string name="compare_dead_zone">Dead Zone</string>
+    <string name="compare_needs_boost">Fair</string>
+    <string name="compare_strong">Strong</string>
+    <string name="compare_optimal">Optimal</string>
+    <string name="compare_throughput_chart">Download vs Upload (Mbps)</string>
+    <string name="compare_ranking">Ranked Mesh Points</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">History</string>
+    <string name="history_empty_title">No Tests Recorded</string>
+    <string name="history_empty_body">Your real measured speed tests will appear here with signal strength, frequency band, and node BSSID.</string>
+    <string name="history_all_points">All Points</string>
+    <string name="history_clear_filter">Clear</string>
+    <string name="history_deleted">Test deleted</string>
+    <string name="action_undo">Undo</string>
+
+    <!-- Dialogs & Sheets -->
+    <string name="sheet_add_point_title">New Mesh Point</string>
+    <string name="sheet_edit_point_title">Edit Mesh Point</string>
+    <string name="field_point_name">Point Name</string>
+    <string name="field_point_name_hint">e.g. Upstairs Office</string>
+    <string name="field_floor_label">Floor / Zone</string>
+    <string name="field_floor_hint">e.g. 2nd Floor</string>
+    <string name="field_role">Node Role</string>
+    <string name="role_primary">Primary Router</string>
+    <string name="role_node">Mesh Node</string>
+    <string name="role_spot">Test Spot</string>
+    <string name="field_icon">Room Icon</string>
+    <string name="field_bssid_bind">Bind Connected BSSID</string>
+    <string name="field_bssid_bind_desc">Auto-match when your phone roams to %1$s</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_test_here">Test Here</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_copy_bssid">Copy BSSID</string>
+    <string name="copied_bssid">BSSID copied to clipboard</string>
+    <string name="cd_signal_meter">Signal strength %1$s</string>
+    <string name="cd_add_mesh_point">Add mesh point</string>
+    <string name="cd_share_report">Share mesh report</string>
+    <string name="cd_delete_item">Delete entry</string>
+    <string name="cd_edit_point">Edit mesh point</string>
+    <string name="cd_close_sheet">Close</string>
+    <string name="cd_mesh_illustration">Isometric mesh Wi-Fi coverage illustration</string>
+
+    <!-- Auto-Detect Mesh Scanner -->
+    <string name="action_auto_detect">Auto-Detect</string>
+    <string name="action_rescan">Scan Again</string>
+    <string name="scanner_title">Auto-Detect Mesh Points</string>
+    <string name="scanner_subtitle">Scans visible Wi-Fi radios sharing your SSID and groups multi-band mesh nodes (Nest Wifi Pro, eero, Deco, Orbi, etc.).</string>
+    <string name="scanner_scanning">Scanning nearby Wi-Fi nodes…</string>
+    <string name="scanner_group_radios">Group multi-band radios</string>
+    <string name="scanner_import_selected">Add %1$d Selected</string>
+    <string name="scanner_import_none">Select Points to Add</string>
+    <string name="scanner_already_saved">Saved</string>
+    <string name="scanner_connected_badge">Connected</string>
+    <string name="scanner_location_off">Turn on device Location (GPS) so Android can return nearby Wi-Fi scan results.</string>
+    <string name="scanner_open_location">Open Settings</string>
+    <string name="scanner_throttled_note">Showing cached OS scan (Android limits active Wi-Fi scans to 4 every 2 min).</string>
+    <string name="scanner_no_results">No mesh radios found for this SSID yet. Walk closer to a point or tap Scan Again.</string>
+    <string name="scanner_permission_needed">Location permission is required to scan visible Wi-Fi BSSIDs on your network.</string>
+    <string name="scanner_imported_toast">Added %1$d mesh points</string>
+    <string name="scanner_updated_toast">Synced %1$d new, updated %2$d existing</string>
+    <string name="scanner_replaced_toast">Replaced saved list with %1$d grouped mesh points</string>
+    <string name="scanner_replace_saved">Replace saved list (%1$d)</string>
+    <string name="scanner_replace_saved_desc">Clears duplicate band-split entries and keeps test history intact</string>
+    <string name="scanner_cluster_mode">Grouping Mode</string>
+    <string name="scanner_smart_hint">Groups multi-band radios into physical mesh points</string>
+    <string name="scanner_mac_hint">Strict MAC prefix &amp; offset matching only</string>
+    <string name="scanner_raw_hint">Shows every individual radio BSSID separately</string>
+    <string name="action_merge_into">Merge into…</string>
+    <string name="merge_dialog_title">Merge %1$s into…</string>
+    <string name="merged_toast">Merged %1$s into %2$s</string>
+    <string name="compare_band_empty_hint">No speed tests recorded on %1$s yet. Android automatically chooses the active band during a test—run a test while connected on %1$s to populate this tab.</string>
+    <string name="cd_auto_detect">Auto-detect mesh points on current SSID</string>
+
+    <!-- Guided Mesh Test -->
+    <string name="mesh_test_title">Mesh Test</string>
+    <string name="mesh_test_subtitle">Walk point-to-point to measure real speed, signal drop-off, and roaming across your whole mesh.</string>
+    <string name="mesh_test_start_btn">Start Mesh Test (%1$d)</string>
+    <string name="mesh_test_no_points">Add or auto-detect your mesh points first to run a guided walk test.</string>
+    <string name="mesh_test_auto_roam">Auto-start on node switch</string>
+    <string name="mesh_test_auto_roam_desc">Automatically starts testing 2 seconds after your phone roams onto the next point</string>
+    <string name="mesh_test_this_point">Test This Point</string>
+    <string name="mesh_test_next_point">Next Point</string>
+    <string name="mesh_test_view_summary">View Summary</string>
+    <string name="mesh_test_skip">Skip</string>
+    <string name="mesh_test_finish_early">Finish</string>
+    <string name="mesh_test_done_compare">Done · Compare</string>
+    <string name="mesh_test_health_score">Mesh Health</string>
+    <string name="mesh_test_consistency">Consistency</string>
+    <string name="mesh_test_unique_nodes">Nodes Hit</string>
+    <string name="mesh_test_avg_down">Avg Down</string>
+    <string name="mesh_test_max_ping">Max Ping</string>
+    <string name="mesh_test_insight">Insight</string>
+    <string name="mesh_test_run_cta">Run Mesh Test</string>
+    <string name="mesh_test_run_cta_sub">Walk through all nodes &amp; score your mesh</string>
+    <string name="mesh_test_distances_title">Approx. Distances Between Points</string>
+    <string name="mesh_test_distances_disclaimer">Estimated from Wi-Fi signal strength (walls &amp; floors affect accuracy).</string>
+    <string name="mesh_test_est_away">%1$s away · %2$d dBm</string>
+    <string name="cd_close_mesh_test">Close mesh test</string>
+
+    <!-- About / Privacy / Disclaimer / FAQ -->
+    <string name="about_title">About &amp; Privacy</string>
+    <string name="about_version_label">MeshPulse · Version %1$s</string>
+    <string name="about_disclaimer_title">Disclaimer</string>
+    <string name="about_disclaimer_body">Signal-based distances between mesh points are estimates calculated from Wi-Fi signal strength (RSSI) and are affected by walls, floors, furniture, and interference. Speed test results reflect your live internet connection, router placement, and public test server load.</string>
+    <string name="about_privacy_title">Privacy Summary</string>
+    <string name="about_privacy_body">No account, ads, or analytics SDKs. Saved mesh points and speed test history stay locally on your device. Foreground Location permission is required by Android solely to read Wi-Fi SSID, BSSID, and nearby scan results—GPS coordinates are never tracked or uploaded. Speed tests connect over HTTPS directly to Cloudflare (with CacheFly/OVH download fallbacks).</string>
+    <string name="about_open_privacy_policy">Open Privacy Policy</string>
+    <string name="about_copy_privacy">Copy Privacy Summary</string>
+    <string name="about_privacy_copied">Privacy summary copied</string>
+    <string name="about_faq_title">FAQ</string>
+    <string name="cd_open_about">About, privacy, and FAQ</string>
+</resources>
